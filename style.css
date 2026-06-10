@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+/*Configurações da caixa "body" que emgloba todos os conteúdos*/
+body{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.99)),
+    url(./Imagens/Avenged\ banner.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Cause", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+/*Cofigurações da caixa que engloba a calculadora*/
+#calculadora{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)),
+    url(./Imagens/aveged-calculadora.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 320px;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 20px;
+    border: solid black 2px;
+    box-shadow: 0px 0px 20px 20px rgba(70, 0, 0, 0.5);
+}
+
+
+
+
+
+
+
+/*Configurações do display da calculadora*/
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color:rgb(20, 20, 20) ;
+    color: rgb(245, 245, 245);
+}
+
+
+
+
+
+
+
+/*Configurações dos botões da calculadora*/
+
+
+
+
+
+
+/*Configurações da caixa que engloba todos os botões*/
+.botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+
+
+
+
+/*Configurações das caixas que englobam cada linha de botões da calculadora*/
+.linha-botoes{
+    display: flex;
+    gap: 15px;
+}
+
+
+
+
+
+
+
+/*Configurações dos botões*/
+button{
+    flex: 1;
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: "Cause", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+button:hover{
+    transition: all 0.1s ease;
+    transform: translateY(-2px);
+}
+
+button:active{
+    transform: translateY(4px);
+    background-color: rgb(59, 59, 59)
+}
+
+
+
+
+
+/*Comfigurações dos operadores (+ , - , * , /)*/
+.operador{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.operador:hover{
+    background-color: rgb(23, 23, 23);
+    color: white;
+    box-shadow: 0px 0px 2px 2px rgb(70, 0, 0, 0.8);
+}
+
+
+
+
+
+/**Configurações do botão delete*/
+.delete{
+    background-image: url(./Imagens/avenged.skull.jpg);
+    background-color: linear-gradient rgba(0, 0, 0, 0.5);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgba(0, 0, 0, 0);
+}
+.delete:hover{
+    background-color: rgb(250, 0, 0);
+    box-shadow: 0px 0px 4px 4px rgb(70, 0, 0);
+    color: rgba(0, 0, 0, 0);
+}
+
+
+
+
+
+/*Configurações do botão limpar (C)*/
+.botao-limpar{
+    background-color: rgb(200, 0, 0);
+    color: white;
+}
+.botao-limpar:hover{
+    background-color: rgb(250, 0, 0);
+    box-shadow: 0px 0px 4px 4px rgb(70, 0, 0);
+    color: white;
+}
+
+
+
+
+
+/*Configurações do botão de igual*/
+.igual{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+.igual:hover{
+    background-color: rgb(18, 18, 18);
+    color: white;
+    box-shadow: 0px 0px 4px 4px rgb(70, 0, 0);
+}
